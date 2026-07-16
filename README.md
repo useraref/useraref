@@ -1,14 +1,22 @@
 <div align="center">
 
-# Hi, I'm Aref Fatehi 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:0F172A,50:2563EB,100:06B6D4&text=Aref%20Fatehi&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Backend%20Engineer%20•%20Open%20Source%20•%20Go%20Developer&descAlignY=62"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1200&center=true&vCenter=true&width=700&lines=Backend+Developer;Go+%7C+PHP+%7C+Python;Networking+%26+Proxy+Technologies;AI+%26+Open+Source+Enthusiast" />
+# 👋 Hi, I'm Aref Fatehi
+
+### Building software where performance meets simplicity.
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&pause=1200&center=true&vCenter=true&width=750&lines=Backend+Developer;Go+Developer;PHP+Developer;Python+Developer;Networking+Enthusiast;Artificial+Intelligence;Open+Source+Contributor"/>
 
 <p>
-Building modern backend systems, networking tools and AI-powered applications.
-</p>
 
-<img src="https://komarev.com/ghpvc/?username=useraref&style=for-the-badge&color=blue" />
+<img src="https://komarev.com/ghpvc/?username=useraref&style=for-the-badge&color=2563EB"/>
+
+<img src="https://img.shields.io/github/followers/useraref?style=for-the-badge"/>
+
+<img src="https://img.shields.io/github/stars/useraref?style=for-the-badge"/>
+
+</p>
 
 </div>
 
@@ -16,85 +24,140 @@ Building modern backend systems, networking tools and AI-powered applications.
 
 # 🚀 About Me
 
-- 🐹 Backend Developer focused on **Go**
-- 🐘 Experienced with **PHP**
-- 🐍 Building AI tools using **Python**
-- 🌐 Interested in **Networking**, **Reverse Proxy**, **HTTP**, **TLS**, **VPN Technologies**
-- 🤖 Exploring Machine Learning & OCR
-- 📦 Open Source Contributor
-- 💡 I enjoy building practical software that solves real problems.
+I'm passionate about building modern backend systems, networking software, and AI-powered applications.
+
+My focus is creating software that is:
+
+- ⚡ Fast
+- 🔒 Reliable
+- 📦 Open Source
+- 🌍 Production Ready
+
+---
+
+# 🎯 Current Focus
+
+```text
+🐹 Go Development
+
+🌐 Networking
+
+⚡ Reverse Proxy
+
+🤖 Artificial Intelligence
+
+☁ Backend Systems
+
+📦 Open Source
+```
 
 ---
 
 # 🛠 Tech Stack
 
-### Languages
+## Languages
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=go,php,python,js,html,css,mysql,bash" />
-</p>
+<p>
 
-### Tools
+<img src="https://skillicons.dev/icons?i=go"/>
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,postman,nginx" />
+<img src="https://skillicons.dev/icons?i=php"/>
+
+<img src="https://skillicons.dev/icons?i=python"/>
+
+<img src="https://skillicons.dev/icons?i=js"/>
+
+<img src="https://skillicons.dev/icons?i=html"/>
+
+<img src="https://skillicons.dev/icons?i=css"/>
+
+<img src="https://skillicons.dev/icons?i=mysql"/>
+
 </p>
 
 ---
 
-# ⭐ Featured Projects
+## Backend & DevOps
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=docker"/>
+
+<img src="https://skillicons.dev/icons?i=linux"/>
+
+<img src="https://skillicons.dev/icons?i=git"/>
+
+<img src="https://skillicons.dev/icons?i=github"/>
+
+<img src="https://skillicons.dev/icons?i=nginx"/>
+
+<img src="https://skillicons.dev/icons?i=vscode"/>
+
+<img src="https://skillicons.dev/icons?i=postman"/>
+
+</p>
+
+---
+
+# 📌 Featured Projects
 
 ## 🚀 MHR-CFW GO
 
-High-performance Go implementation of MHR-CFW
+Modern high-performance implementation written in Go.
 
-- HTTP/2
-- Connection Pooling
-- MITM
-- Proxy
-- Performance Optimized
+✔ HTTP/2
 
----
+✔ MITM
 
-## 🤖 Document Classifier
+✔ Connection Pooling
 
-AI-based OCR document classification.
+✔ Reverse Proxy
 
-**Stack**
-
-- Python
-- TensorFlow
-- Tesseract OCR
-- Machine Learning
+✔ Performance Optimized
 
 ---
 
-## 🍽 Reyhoon Catering
+## 🤖 AI Document Classifier
 
-Modern online ordering platform.
+OCR powered document classification.
 
-Features
+Python
 
-- Live Orders
-- Admin Dashboard
-- Payment Gateway
-- Responsive Design
+TensorFlow
+
+Machine Learning
+
+Tesseract OCR
 
 ---
 
-# 📈 GitHub Statistics
+## 🍽 Reyhoon
+
+Modern restaurant ordering platform.
+
+✔ Dashboard
+
+✔ Payment Gateway
+
+✔ Live Orders
+
+✔ Responsive Design
+
+---
+
+# 📈 GitHub Analytics
 
 <p align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=useraref&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=useraref&show_icons=true&theme=tokyonight&hide_border=true"/>
 
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=useraref&theme=tokyonight&hide_border=true"/>
+<img height="180" src="https://streak-stats.demolab.com?user=useraref&theme=tokyonight&hide_border=true"/>
 
 </p>
 
 ---
 
-# 📊 Most Used Languages
+# 📊 Languages
 
 <p align="center">
 
@@ -108,46 +171,96 @@ Features
 
 <p align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=useraref&theme=tokyo-night&hide_border=true"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=useraref&theme=tokyo-night"/>
 
 </p>
 
 ---
 
-# 🏆 GitHub Trophies
+# 🏆 GitHub Trophy
 
 <p align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=useraref&theme=tokyonight&no-frame=true&row=1&column=6"/>
+<img src="https://github-profile-trophy.vercel.app/?username=useraref&theme=tokyonight&row=2&column=4&no-frame=true"/>
 
 </p>
+
+---
+
+# 📅 Roadmap
+
+```text
+█████████████████████░░░ Go
+
+██████████████████░░░░░ Backend
+
+████████████████░░░░░░░ AI
+
+█████████████████░░░░░░ Networking
+
+███████████░░░░░░░░░░░ Open Source
+```
+
+---
+
+# 🌍 Interests
+
+- Backend Engineering
+
+- Distributed Systems
+
+- Networking
+
+- Reverse Proxy
+
+- Artificial Intelligence
+
+- Automation
+
+- Linux
 
 ---
 
 # 📚 Currently Learning
 
 - Advanced Go
+
 - Distributed Systems
+
+- System Design
+
 - High Performance Networking
-- Reverse Proxy Architecture
+
 - AI Engineering
 
 ---
 
 # 🤝 Open Source
 
-I'm always interested in collaborating on:
+I enjoy collaborating on:
 
-- Go Projects
+- Go
+
+- Backend
+
 - Networking
-- Backend Development
-- AI Tools
+
+- AI
+
 - Open Source
 
 ---
 
 <div align="center">
 
+## 💡 Philosophy
+
+> **"Good software is simple, fast and solves real problems."**
+
+---
+
 ### Code • Learn • Build • Repeat
+
+<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg"/>
 
 </div>
