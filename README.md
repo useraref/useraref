@@ -1,280 +1,184 @@
-<!-- ===================== HERO ===================== -->
-
 <div align="center">
 
-# Hey, I'm Aref 👋
+# `AREF_OS`
 
-### 🚀 Building my way from Python to AI Engineering
+```text
+╭──────────────────────────────────────────────────────────────╮
+│                                                              │
+│  AREF_OS v0.1                                                │
+│  ──────────────────────────────────────────────────────────  │
+│                                                              │
+│  $ whoami                                                    │
+│                                                              │
+│  aref                                                       │
+│                                                              │
+│  $ status                                                     │
+│                                                              │
+│  [●] PYTHON        learning                                 │
+│  [●] SYSTEMS       exploring                                │
+│  [○] BACKEND       next                                     │
+│  [○] AI            target                                   │
+│                                                              │
+╰──────────────────────────────────────────────────────────────╯
+```
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D4FF&center=true&vCenter=true&random=false&width=700&lines=Learning+Python+%F0%9F%90%8D;Building+Real+Projects+%F0%9F%9B%A0%EF%B8%8F;Learning+How+Systems+Actually+Work+%E2%9A%99%EF%B8%8F;Future+Software+Engineer+%E2%86%92+AI+Engineer+%F0%9F%A4%96" />
-
-<br/>
-
-[![Profile Views](https://komarev.com/ghpvc/?username=useraref\&label=PROFILE+VIEWS\&color=00D4FF\&style=for-the-badge)](https://github.com/useraref)
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&pause=1300&color=8B5CF6&center=true&vCenter=true&width=700&lines=%24+booting+aref_os...;%24+loading+python...;%24+building+engineering+foundations...;%24+target%3A+AI+ENGINEERING" />
 
 </div>
 
 ---
 
-## 🧠 About Me
+## `> /about`
 
-```python
-class Aref:
-    def __init__(self):
-        self.currently_learning = ["Python 🐍"]
-        self.next_steps = [
-            "Git & GitHub",
-            "SQL & PostgreSQL",
-            "Linux & Networking",
-            "Backend Development",
-            "FastAPI & Docker"
-        ]
-        self.future_goal = "AI Engineer 🤖"
+I'm Aref.
 
-    def mindset(self):
-        return "Learn → Build → Break → Fix → Repeat 🚀"
+Currently learning **Python** and building the foundations required to become a software engineer.
 
-
-me = Aref()
-
-print(me.mindset())
-```
+The long-term target is **AI Engineering** — not just using AI, but understanding and building the systems around it.
 
 ```text
-Learn → Build → Break → Fix → Repeat 🚀
+┌──────────────────────────────────────────────────────┐
+│                                                      │
+│  LEARN        →        BUILD        →       BREAK    │
+│                                                      │
+│       ↑                                      ↓       │
+│       └──────────── UNDERSTAND ← DEBUG ─────┘       │
+│                                                      │
+└──────────────────────────────────────────────────────┘
 ```
 
 ---
 
-# 🗺️ My Engineering Journey
+## `> /roadmap`
 
 ```text
-                    ┌───────────────┐
-                    │    START 🚀   │
-                    └───────┬───────┘
-                            │
-                            ▼
-                  ┌─────────────────┐
-                  │ 🐍 PYTHON       │
-                  │   LEARNING NOW  │
-                  └────────┬────────┘
-                           │
-                           ▼
-                  ┌─────────────────┐
-                  │ 🔧 GIT & GITHUB │
-                  └────────┬────────┘
-                           │
-                           ▼
-                  ┌─────────────────┐
-                  │ 🗄️ SQL          │
-                  │ PostgreSQL      │
-                  └────────┬────────┘
-                           │
-                           ▼
-                  ┌─────────────────┐
-                  │ 🐧 LINUX        │
-                  │ 🌐 NETWORKING   │
-                  └────────┬────────┘
-                           │
-                           ▼
-                  ┌─────────────────┐
-                  │ ⚡ BACKEND       │
-                  │ FastAPI + APIs  │
-                  └────────┬────────┘
-                           │
-                           ▼
-                  ┌─────────────────┐
-                  │ 🐳 DOCKER       │
-                  │ ☁️ DEPLOYMENT   │
-                  └────────┬────────┘
-                           │
-                           ▼
-            ┌─────────────────────────────┐
-            │ 🤖 AI ENGINEERING           │
-            │ LLMs • RAG • Agents         │
-            │ AI Systems • MLOps          │
-            └─────────────────────────────┘
+[01] Python
+      │
+      ├── fundamentals
+      ├── problem solving
+      └── projects
+           │
+           ▼
+[02] Data
+      │
+      ├── SQL
+      └── PostgreSQL
+           │
+           ▼
+[03] Systems
+      │
+      ├── Linux
+      ├── Networking
+      └── HTTP
+           │
+           ▼
+[04] Backend
+      │
+      ├── APIs
+      ├── FastAPI
+      └── Docker
+           │
+           ▼
+[05] AI
+      │
+      ├── LLMs
+      ├── RAG
+      ├── Agents
+      └── AI Systems
 ```
 
 ---
 
-# ⚡ Current Status
-
-<table>
-<tr>
-<td width="50%">
-
-### 🐍 Currently Learning
-
-![Python](https://img.shields.io/badge/Python-Learning-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
-
-Currently focused on:
+## `> /current_process`
 
 ```text
-✓ Strings
-✓ Variables
-✓ Indexing
-✓ Slicing
+$ ps
 
-→ Next: Data Types
-→ Next: Input
-→ Next: Conditions
-```
-
-</td>
-
-<td width="50%">
-
-### 🎯 Mission
-
-```text
-[██████░░░░░░░░░░░░░░] 30%
-
-Python Fundamentals
-        ↓
-Software Engineering
-        ↓
-AI Engineering
-```
-
-🚧 Progress in motion...
-
-</td>
-</tr>
-</table>
-
----
-
-# 🛠️ Tech Stack
-
-### 🟢 Learning Now
-
-<p>
-<img src="https://skillicons.dev/icons?i=python" />
-</p>
-
-### 🟡 Next Up
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,postgres,linux,fastapi,docker" />
-</p>
-
-### 🔵 Future Direction
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,postgres,docker,linux" />
-</p>
-
-```text
-AI Systems
-├── LLMs
-├── RAG
-├── AI Agents
-├── Vector Databases
-└── MLOps
+PID     PROCESS                    STATUS
+─────────────────────────────────────────────
+001     python.exe                 RUNNING
+002     learning.exe               RUNNING
+003     building.exe               RUNNING
+004     perfectionism.exe          DISABLED
+005     excuses.exe                KILLED
 ```
 
 ---
 
-# 📊 GitHub Activity
+## `> /stack`
 
-<div align="center">
+```text
+LANGUAGES
+└── Python
 
-<img src="https://github-readme-stats.vercel.app/api?username=useraref&show_icons=true&theme=transparent&hide_border=true&title_color=00D4FF&icon_color=00D4FF" />
+SYSTEMS
+└── Linux · Networking
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=useraref&theme=transparent&hide_border=true&ring=00D4FF&fire=00D4FF&currStreakLabel=00D4FF" />
+DATA
+└── SQL · PostgreSQL
 
-</div>
+BACKEND
+└── FastAPI · REST APIs
+
+INFRASTRUCTURE
+└── Docker · Cloud
+
+AI
+└── LLMs · RAG · Agents
+```
+
+> Most of these are **learning targets**, not claims of current expertise.
 
 ---
 
-# 🧩 My Philosophy
-
-> ### Don't chase every new technology.
->
-> ### Learn the fundamentals.
->
-> ### Build real things.
->
-> ### Use AI to multiply your abilities.
+## `> /mindset`
 
 ```text
-                 IDEA
-                   │
-                   ▼
-                PROBLEM
-                   │
-                   ▼
-                THINK 🧠
-                   │
-                   ▼
-                BUILD 🛠️
-                   │
-                   ▼
-                BREAK 💥
-                   │
-                   ▼
-                DEBUG 🔍
-                   │
-                   ▼
-                LEARN 📚
-                   │
-                   └───────────────┐
-                                   │
-                                   ▼
-                              LEVEL UP 🚀
+┌──────────────────────────────────────────────┐
+│                                              │
+│  Don't memorize everything.                  │
+│  Understand the system.                      │
+│                                              │
+│  Don't chase every trend.                    │
+│  Build foundations.                          │
+│                                              │
+│  Don't compete with AI.                      │
+│  Learn to build with it.                     │
+│                                              │
+└──────────────────────────────────────────────┘
 ```
 
 ---
 
-# 🚀 The Goal
+## `> /logs`
 
 ```text
-   ┌────────────┐
-   │  BEGINNER  │
-   └─────┬──────┘
-         │
-         ▼
-   ┌────────────┐
-   │  PYTHON 🐍 │
-   └─────┬──────┘
-         │
-         ▼
-   ┌─────────────────────┐
-   │ SOFTWARE ENGINEER   │
-   └──────────┬──────────┘
-              │
-              ▼
-   ╔═════════════════════╗
-   ║   AI ENGINEER 🤖    ║
-   ╚═════════════════════╝
+[2026] ── Starting Python
+   │
+   ├── learning
+   ├── experimenting
+   ├── building
+   └── ███████░░░░░░░░░░░  in progress
 ```
-
----
-
-# 🐍 Contribution Snake
-
-<div align="center">
-
-![Snake animation](https://raw.githubusercontent.com/useraref/useraref/output/github-contribution-grid-snake.svg)
-
-</div>
 
 ---
 
 <div align="center">
 
-### ⚡ Still learning. Still building. Still leveling up.
-
 ```text
-while not successful:
-    learn()
-    build()
-    fail()
-    debug()
-    improve()
+┌─────────────────────────────────────────────┐
+│                                             │
+│  $ ./future                                 │
+│                                             │
+│  Software Engineer → AI Engineer            │
+│                                             │
+│  [ SYSTEM INITIALIZING... ]                 │
+│                                             │
+└─────────────────────────────────────────────┘
 ```
 
-### 🚀 See you at the next commit.
+### `the system is still booting.`
+
+**Aref © 2026**
 
 </div>
