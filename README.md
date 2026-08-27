@@ -1,266 +1,280 @@
+<!-- ===================== HERO ===================== -->
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:0F172A,50:2563EB,100:06B6D4&text=Aref%20Fatehi&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Backend%20Engineer%20•%20Open%20Source%20•%20Go%20Developer&descAlignY=62"/>
+# Hey, I'm Aref 👋
 
-# 👋 Hi, I'm Aref Fatehi
+### 🚀 Building my way from Python to AI Engineering
 
-### Building software where performance meets simplicity.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D4FF&center=true&vCenter=true&random=false&width=700&lines=Learning+Python+%F0%9F%90%8D;Building+Real+Projects+%F0%9F%9B%A0%EF%B8%8F;Learning+How+Systems+Actually+Work+%E2%9A%99%EF%B8%8F;Future+Software+Engineer+%E2%86%92+AI+Engineer+%F0%9F%A4%96" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&pause=1200&center=true&vCenter=true&width=750&lines=Backend+Developer;Go+Developer;PHP+Developer;Python+Developer;Networking+Enthusiast;Artificial+Intelligence;Open+Source+Contributor"/>
+<br/>
 
-<p>
-
-<img src="https://komarev.com/ghpvc/?username=useraref&style=for-the-badge&color=2563EB"/>
-
-<img src="https://img.shields.io/github/followers/useraref?style=for-the-badge"/>
-
-<img src="https://img.shields.io/github/stars/useraref?style=for-the-badge"/>
-
-</p>
+[![Profile Views](https://komarev.com/ghpvc/?username=useraref\&label=PROFILE+VIEWS\&color=00D4FF\&style=for-the-badge)](https://github.com/useraref)
 
 </div>
 
 ---
 
-# 🚀 About Me
+## 🧠 About Me
 
-I'm passionate about building modern backend systems, networking software, and AI-powered applications.
+```python
+class Aref:
+    def __init__(self):
+        self.currently_learning = ["Python 🐍"]
+        self.next_steps = [
+            "Git & GitHub",
+            "SQL & PostgreSQL",
+            "Linux & Networking",
+            "Backend Development",
+            "FastAPI & Docker"
+        ]
+        self.future_goal = "AI Engineer 🤖"
 
-My focus is creating software that is:
+    def mindset(self):
+        return "Learn → Build → Break → Fix → Repeat 🚀"
 
-- ⚡ Fast
-- 🔒 Reliable
-- 📦 Open Source
-- 🌍 Production Ready
 
----
+me = Aref()
 
-# 🎯 Current Focus
+print(me.mindset())
+```
 
 ```text
-🐹 Go Development
-
-🌐 Networking
-
-⚡ Reverse Proxy
-
-🤖 Artificial Intelligence
-
-☁ Backend Systems
-
-📦 Open Source
+Learn → Build → Break → Fix → Repeat 🚀
 ```
 
 ---
 
-# 🛠 Tech Stack
-
-## Languages
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=go"/>
-
-<img src="https://skillicons.dev/icons?i=php"/>
-
-<img src="https://skillicons.dev/icons?i=python"/>
-
-<img src="https://skillicons.dev/icons?i=js"/>
-
-<img src="https://skillicons.dev/icons?i=html"/>
-
-<img src="https://skillicons.dev/icons?i=css"/>
-
-<img src="https://skillicons.dev/icons?i=mysql"/>
-
-</p>
-
----
-
-## Backend & DevOps
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=docker"/>
-
-<img src="https://skillicons.dev/icons?i=linux"/>
-
-<img src="https://skillicons.dev/icons?i=git"/>
-
-<img src="https://skillicons.dev/icons?i=github"/>
-
-<img src="https://skillicons.dev/icons?i=nginx"/>
-
-<img src="https://skillicons.dev/icons?i=vscode"/>
-
-<img src="https://skillicons.dev/icons?i=postman"/>
-
-</p>
-
----
-
-# 📌 Featured Projects
-
-## 🚀 MHR-CFW GO
-
-Modern high-performance implementation written in Go.
-
-✔ HTTP/2
-
-✔ MITM
-
-✔ Connection Pooling
-
-✔ Reverse Proxy
-
-✔ Performance Optimized
-
----
-
-## 🤖 AI Document Classifier
-
-OCR powered document classification.
-
-Python
-
-TensorFlow
-
-Machine Learning
-
-Tesseract OCR
-
----
-
-## 🍽 Reyhoon
-
-Modern restaurant ordering platform.
-
-✔ Dashboard
-
-✔ Payment Gateway
-
-✔ Live Orders
-
-✔ Responsive Design
-
----
-
-# 📈 GitHub Analytics
-
-<p align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=useraref&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="180" src="https://streak-stats.demolab.com?user=useraref&theme=tokyonight&hide_border=true"/>
-
-</p>
-
----
-
-# 📊 Languages
-
-<p align="center">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=useraref&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</p>
-
----
-
-# 📈 Contribution Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=useraref&theme=tokyo-night"/>
-
-</p>
-
----
-
-# 🏆 GitHub Trophy
-
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=useraref&theme=tokyonight&row=2&column=4&no-frame=true"/>
-
-</p>
-
----
-
-# 📅 Roadmap
+# 🗺️ My Engineering Journey
 
 ```text
-█████████████████████░░░ Go
-
-██████████████████░░░░░ Backend
-
-████████████████░░░░░░░ AI
-
-█████████████████░░░░░░ Networking
-
-███████████░░░░░░░░░░░ Open Source
+                    ┌───────────────┐
+                    │    START 🚀   │
+                    └───────┬───────┘
+                            │
+                            ▼
+                  ┌─────────────────┐
+                  │ 🐍 PYTHON       │
+                  │   LEARNING NOW  │
+                  └────────┬────────┘
+                           │
+                           ▼
+                  ┌─────────────────┐
+                  │ 🔧 GIT & GITHUB │
+                  └────────┬────────┘
+                           │
+                           ▼
+                  ┌─────────────────┐
+                  │ 🗄️ SQL          │
+                  │ PostgreSQL      │
+                  └────────┬────────┘
+                           │
+                           ▼
+                  ┌─────────────────┐
+                  │ 🐧 LINUX        │
+                  │ 🌐 NETWORKING   │
+                  └────────┬────────┘
+                           │
+                           ▼
+                  ┌─────────────────┐
+                  │ ⚡ BACKEND       │
+                  │ FastAPI + APIs  │
+                  └────────┬────────┘
+                           │
+                           ▼
+                  ┌─────────────────┐
+                  │ 🐳 DOCKER       │
+                  │ ☁️ DEPLOYMENT   │
+                  └────────┬────────┘
+                           │
+                           ▼
+            ┌─────────────────────────────┐
+            │ 🤖 AI ENGINEERING           │
+            │ LLMs • RAG • Agents         │
+            │ AI Systems • MLOps          │
+            └─────────────────────────────┘
 ```
 
 ---
 
-# 🌍 Interests
+# ⚡ Current Status
 
-- Backend Engineering
+<table>
+<tr>
+<td width="50%">
 
-- Distributed Systems
+### 🐍 Currently Learning
 
-- Networking
+![Python](https://img.shields.io/badge/Python-Learning-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
 
-- Reverse Proxy
+Currently focused on:
 
-- Artificial Intelligence
+```text
+✓ Strings
+✓ Variables
+✓ Indexing
+✓ Slicing
 
-- Automation
+→ Next: Data Types
+→ Next: Input
+→ Next: Conditions
+```
 
-- Linux
+</td>
+
+<td width="50%">
+
+### 🎯 Mission
+
+```text
+[██████░░░░░░░░░░░░░░] 30%
+
+Python Fundamentals
+        ↓
+Software Engineering
+        ↓
+AI Engineering
+```
+
+🚧 Progress in motion...
+
+</td>
+</tr>
+</table>
 
 ---
 
-# 📚 Currently Learning
+# 🛠️ Tech Stack
 
-- Advanced Go
+### 🟢 Learning Now
 
-- Distributed Systems
+<p>
+<img src="https://skillicons.dev/icons?i=python" />
+</p>
 
-- System Design
+### 🟡 Next Up
 
-- High Performance Networking
+<p>
+<img src="https://skillicons.dev/icons?i=git,postgres,linux,fastapi,docker" />
+</p>
 
-- AI Engineering
+### 🔵 Future Direction
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,postgres,docker,linux" />
+</p>
+
+```text
+AI Systems
+├── LLMs
+├── RAG
+├── AI Agents
+├── Vector Databases
+└── MLOps
+```
 
 ---
 
-# 🤝 Open Source
+# 📊 GitHub Activity
 
-I enjoy collaborating on:
+<div align="center">
 
-- Go
+<img src="https://github-readme-stats.vercel.app/api?username=useraref&show_icons=true&theme=transparent&hide_border=true&title_color=00D4FF&icon_color=00D4FF" />
 
-- Backend
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=useraref&theme=transparent&hide_border=true&ring=00D4FF&fire=00D4FF&currStreakLabel=00D4FF" />
 
-- Networking
+</div>
 
-- AI
+---
 
-- Open Source
+# 🧩 My Philosophy
+
+> ### Don't chase every new technology.
+>
+> ### Learn the fundamentals.
+>
+> ### Build real things.
+>
+> ### Use AI to multiply your abilities.
+
+```text
+                 IDEA
+                   │
+                   ▼
+                PROBLEM
+                   │
+                   ▼
+                THINK 🧠
+                   │
+                   ▼
+                BUILD 🛠️
+                   │
+                   ▼
+                BREAK 💥
+                   │
+                   ▼
+                DEBUG 🔍
+                   │
+                   ▼
+                LEARN 📚
+                   │
+                   └───────────────┐
+                                   │
+                                   ▼
+                              LEVEL UP 🚀
+```
+
+---
+
+# 🚀 The Goal
+
+```text
+   ┌────────────┐
+   │  BEGINNER  │
+   └─────┬──────┘
+         │
+         ▼
+   ┌────────────┐
+   │  PYTHON 🐍 │
+   └─────┬──────┘
+         │
+         ▼
+   ┌─────────────────────┐
+   │ SOFTWARE ENGINEER   │
+   └──────────┬──────────┘
+              │
+              ▼
+   ╔═════════════════════╗
+   ║   AI ENGINEER 🤖    ║
+   ╚═════════════════════╝
+```
+
+---
+
+# 🐍 Contribution Snake
+
+<div align="center">
+
+![Snake animation](https://raw.githubusercontent.com/useraref/useraref/output/github-contribution-grid-snake.svg)
+
+</div>
 
 ---
 
 <div align="center">
 
-## 💡 Philosophy
+### ⚡ Still learning. Still building. Still leveling up.
 
-> **"Good software is simple, fast and solves real problems."**
+```text
+while not successful:
+    learn()
+    build()
+    fail()
+    debug()
+    improve()
+```
 
----
-
-### Code • Learn • Build • Repeat
-
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg"/>
+### 🚀 See you at the next commit.
 
 </div>
