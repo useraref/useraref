@@ -1,184 +1,156 @@
 <div align="center">
 
-# `AREF_OS`
+# Aref
 
-```text
-╭──────────────────────────────────────────────────────────────╮
-│                                                              │
-│  AREF_OS v0.1                                                │
-│  ──────────────────────────────────────────────────────────  │
-│                                                              │
-│  $ whoami                                                    │
-│                                                              │
-│  aref                                                       │
-│                                                              │
-│  $ status                                                     │
-│                                                              │
-│  [●] PYTHON        learning                                 │
-│  [●] SYSTEMS       exploring                                │
-│  [○] BACKEND       next                                     │
-│  [○] AI            target                                   │
-│                                                              │
-╰──────────────────────────────────────────────────────────────╯
-```
+### Software Engineering · AI
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&pause=1300&color=8B5CF6&center=true&vCenter=true&width=700&lines=%24+booting+aref_os...;%24+loading+python...;%24+building+engineering+foundations...;%24+target%3A+AI+ENGINEERING" />
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=3500&pause=1200&color=8B5CF6&center=true&vCenter=true&width=620&lines=Building+the+foundations.;Learning+how+systems+work.;Turning+ideas+into+software.;%E2%86%92+AI+Engineering" />
+
+<br/>
+
+`Python`  ·  `Systems`  ·  `AI`
 
 </div>
 
 ---
 
-## `> /about`
+<div align="center">
 
-I'm Aref.
+### Currently building the foundation.
 
-Currently learning **Python** and building the foundations required to become a software engineer.
+**Python → Software Engineering → AI Engineering**
 
-The long-term target is **AI Engineering** — not just using AI, but understanding and building the systems around it.
+</div>
 
-```text
-┌──────────────────────────────────────────────────────┐
-│                                                      │
-│  LEARN        →        BUILD        →       BREAK    │
-│                                                      │
-│       ↑                                      ↓       │
-│       └──────────── UNDERSTAND ← DEBUG ─────┘       │
-│                                                      │
-└──────────────────────────────────────────────────────┘
-```
+<br/>
 
----
+<table align="center">
+<tr>
+<td align="center" width="25%">
 
-## `> /roadmap`
+### `01`
 
-```text
-[01] Python
-      │
-      ├── fundamentals
-      ├── problem solving
-      └── projects
-           │
-           ▼
-[02] Data
-      │
-      ├── SQL
-      └── PostgreSQL
-           │
-           ▼
-[03] Systems
-      │
-      ├── Linux
-      ├── Networking
-      └── HTTP
-           │
-           ▼
-[04] Backend
-      │
-      ├── APIs
-      ├── FastAPI
-      └── Docker
-           │
-           ▼
-[05] AI
-      │
-      ├── LLMs
-      ├── RAG
-      ├── Agents
-      └── AI Systems
-```
+**Python**
+
+Learning
+
+</td>
+
+<td align="center" width="25%">
+
+### `02`
+
+**Data**
+
+Next
+
+</td>
+
+<td align="center" width="25%">
+
+### `03`
+
+**Systems**
+
+Next
+
+</td>
+
+<td align="center" width="25%">
+
+### `04`
+
+**AI**
+
+Goal
+
+</td>
+</tr>
+</table>
 
 ---
 
-## `> /current_process`
+## About
 
-```text
-$ ps
+I'm Aref — currently learning Python and building the engineering fundamentals behind the software I want to create.
 
-PID     PROCESS                    STATUS
-─────────────────────────────────────────────
-001     python.exe                 RUNNING
-002     learning.exe               RUNNING
-003     building.exe               RUNNING
-004     perfectionism.exe          DISABLED
-005     excuses.exe                KILLED
-```
+My long-term direction is **AI Engineering**.
+
+Not just prompting models.
+
+Not just calling an API.
+
+I want to understand the systems underneath them — and eventually build reliable AI-powered products.
 
 ---
 
-## `> /stack`
+## Direction
 
 ```text
-LANGUAGES
-└── Python
-
-SYSTEMS
-└── Linux · Networking
-
-DATA
-└── SQL · PostgreSQL
-
-BACKEND
-└── FastAPI · REST APIs
-
-INFRASTRUCTURE
-└── Docker · Cloud
-
-AI
-└── LLMs · RAG · Agents
+                         AI ENGINEERING
+                               ↑
+                               │
+                        Backend & APIs
+                               ↑
+                               │
+                       Systems & Networking
+                               ↑
+                               │
+                         Data & SQL
+                               ↑
+                               │
+                            Python
+                               ↑
+                               │
+                         Fundamentals
 ```
 
-> Most of these are **learning targets**, not claims of current expertise.
+Every layer makes the next one easier.
 
 ---
 
-## `> /mindset`
+## Now
 
-```text
-┌──────────────────────────────────────────────┐
-│                                              │
-│  Don't memorize everything.                  │
-│  Understand the system.                      │
-│                                              │
-│  Don't chase every trend.                    │
-│  Build foundations.                          │
-│                                              │
-│  Don't compete with AI.                      │
-│  Learn to build with it.                     │
-│                                              │
-└──────────────────────────────────────────────┘
-```
+**Learning Python**
+
+Currently exploring:
+
+`Variables` · `Strings` · `Indexing` · `Slicing` · `Functions` · `Logic`
+
+Next:
+
+`Data Structures` → `Projects` → `SQL` → `Backend`
 
 ---
 
-## `> /logs`
+## Principles
 
-```text
-[2026] ── Starting Python
-   │
-   ├── learning
-   ├── experimenting
-   ├── building
-   └── ███████░░░░░░░░░░░  in progress
-```
+**01 — Fundamentals over hype**
+
+Technologies change. Fundamentals compound.
+
+**02 — Build, don't just watch**
+
+Every concept should eventually become something I can build.
+
+**03 — AI is leverage**
+
+The goal isn't to compete with AI.
+
+The goal is to become better at building with it.
 
 ---
 
 <div align="center">
 
-```text
-┌─────────────────────────────────────────────┐
-│                                             │
-│  $ ./future                                 │
-│                                             │
-│  Software Engineer → AI Engineer            │
-│                                             │
-│  [ SYSTEM INITIALIZING... ]                 │
-│                                             │
-└─────────────────────────────────────────────┘
-```
+<br/>
 
-### `the system is still booting.`
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=gradient&customColorList=12,14,16&animation=twinkling"/>
 
-**Aref © 2026**
+### Currently loading...
+
+`Python ███████░░░░░░░░`
+
+**The journey has started.**
 
 </div>
